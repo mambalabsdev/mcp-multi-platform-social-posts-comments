@@ -214,7 +214,7 @@ server.registerTool(
       "Search public posts and comments on Bluesky, Hacker News, Mastodon, Lemmy, Reddit, and YouTube, or read the comments on given post addresses. Returns one row layout across platforms. No login. Reddit search needs subreddits in reddit_subreddits (Arctic Shift archive) or the caller's own Serper or Brave key in search_api_key. Instagram, X, Facebook, TikTok, and LinkedIn are not covered. Pay per event on Apify.",
     annotations: {
       title: "Get public social posts and comments",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,

@@ -1,0 +1,25 @@
+{
+  "name": "mcp-multi-platform-social-posts-comments",
+  "version": "1.1.1",
+  "description": "MCP server for Multi Platform Social Posts and Comments. Public posts and comments from 6 platforms in one row layout. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-multi-platform-social-posts-comments": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-multi-platform-social-posts-comments"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

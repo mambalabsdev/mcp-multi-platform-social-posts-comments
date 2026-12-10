@@ -1,0 +1,50 @@
+{
+  "name": "mamba-multi-platform-social-posts-comments",
+  "displayName": "Multi Platform Social Posts and Comments",
+  "version": "1.1.1",
+  "description": "MCP server for Multi Platform Social Posts and Comments. Public posts and comments from 6 platforms in one row layout. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/multi-platform-social-posts-comments",
+  "repository": "https://github.com/mambalabsdev/mcp-multi-platform-social-posts-comments",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "social media",
+    "comments",
+    "reddit",
+    "bluesky",
+    "youtube",
+    "hacker news",
+    "mastodon",
+    "lemmy"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/multi-platform-social-posts-comments",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-multi-platform-social-posts-comments/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-multi-platform-social-posts-comments": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-multi-platform-social-posts-comments@1.1.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

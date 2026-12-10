@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-multi-platform-social-posts-comments"
+        "@mambalabsdev/mcp-multi-platform-social-posts-comments@1.1.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

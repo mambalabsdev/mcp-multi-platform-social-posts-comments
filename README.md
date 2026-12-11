@@ -22,7 +22,7 @@ Reddit changed how its data can be reached: it closed logged-out search about 5 
 
 ## What it does
 
-Give keywords or post addresses. The actor reads public posts and their comments from Bluesky, Hacker News, Mastodon, Lemmy, Reddit, and YouTube, with no login, and returns one row layout for all of them. Reddit is read from the Arctic Shift archive for the subreddits you name, or across all of Reddit with your own Serper or Brave key. A free status row per query and platform says what each returned or why it was blocked. Instagram, X, Facebook, TikTok, and LinkedIn are not covered.
+Give keywords or post addresses. The actor reads public posts and their comments from Bluesky, Hacker News, Mastodon, Lemmy, Reddit, and YouTube, with no login, and returns one row layout for all of them, with each post and comment tagged by intent: a recommendation request, a complaint, or a question. Reddit is read from the Arctic Shift archive for the subreddits you name, or across all of Reddit with your own Serper or Brave key. A free status row per query and platform says what each returned or why it was blocked. Instagram, X, Facebook, TikTok, and LinkedIn are not covered.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
